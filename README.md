@@ -20,5 +20,3 @@ Onchain activity checker for **Arc Testnet** — the Layer 1 built by Circle, us
 | RPC | https://rpc.testnet.arc.network |
 | Explorer | https://testnet.arcscan.app |
 | Native Token | USDC |
-
-## Deploy to GitHub + Vercel
